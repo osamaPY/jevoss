@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/mertkayacs/jevoss/compare/v0.2.1...v0.3.0) (2026-12-23)
+
+
+### Features
+
+* **cli:** configure calibration group size and coverage levels ([#38](https://github.com/mertkayacs/jevoss/issues/38)) ([806d851](https://github.com/mertkayacs/jevoss/commit/806d851234776d3864376aa2234a3e5b905f167c))
+
+
+### Documentation
+
+* add JevMade badge ([049488c](https://github.com/mertkayacs/jevoss/commit/049488c413386b9642f9e3c11f016e8212fe24af))
+* **contributing:** welcome big pull requests ([a8308e0](https://github.com/mertkayacs/jevoss/commit/a8308e02665fbb8c91139c6a62870e03ce5f2b38))
+
 ## [0.2.1](https://github.com/mertkayacs/jevoss/compare/v0.2.0...v0.2.1) (2026-12-16)
 
 
